@@ -7,3 +7,6 @@ If I was a Card Broker what website would I use to find a specific card on the i
 Price bot, web scraping Coding Languages: ● Search bar for entering keywords ● html ● css ● Javascript ● Python ● Pyscript ● Packages: Pandas, numpy, Selenium, Beautiful Soup, Pyodide
 
 Issues we may run into... -Runtime lag due to crawling multiple websites and having to compile all data into a spreadsheet. -Using different coding languages may pose a problem when converting or using input data.
+
+Updated
+Webscraping is managed through a Tkinter app is run, converted into an .exe file.
