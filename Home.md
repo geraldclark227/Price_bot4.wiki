@@ -9,4 +9,4 @@ Price bot, web scraping Coding Languages: ‚óè Search bar for entering keywords ‚
 Issues we may run into... -Runtime lag due to crawling multiple websites and having to compile all data into a spreadsheet. -Using different coding languages may pose a problem when converting or using input data.
 
 Updated.
-Webscraping is managed through a Tkinter app is run, converted into an .exe file.
+Webscraping is managed through a Tkinter app, later converted into an .exe file.
