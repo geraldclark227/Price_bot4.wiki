@@ -1,12 +1,37 @@
-Welcome to the Price_bot4 wiki!
+Overview
 
-Price_bot
+Our cards bot app help collectors and enthusiasts easily search and compare prices for Marvel trading cards across multiple online platforms, including Beckett Marketplace, Amazon, and eBay. The tool uses Python, web scraping, and the Tkinter library to create an efficient and user-friendly experience.
 
-If I was a Card Broker what website would I use to find a specific card on the internet? New website will collect different websites data to return a spreadsheet filtered and sorted by price of the specific collectible card done through web scraping. ● Website will include a search bar ● Price bot then will be deployed/activated by clicking a search button ● Price bot will return a spreadsheet with specific card data ○ Date (year) ○ Card set (type) ○ Card Brand ○ Card title ○ PSA grade (8-10) ○ Returns ‘Bid/Best Offer’ options
+Features
 
-Price bot, web scraping Coding Languages: ● Search bar for entering keywords ● html ● css ● Javascript ● Python ● Pyscript ● Packages: Pandas, numpy, Selenium, Beautiful Soup, Pyodide
+Search for trading cards based on the year, card set, character, and PSA grade.
+Scrape and extract relevant information, such as title, price, and URL, from search results on Beckett Marketplace, Amazon, and eBay.
+Store the extracted information in a DataFrame and export it to CSV and Excel files.
+Display the search results in a Tkinter GUI, allowing users to interact with the data and open product URLs directly from the application.
+Dependencies
 
-Issues we may run into... -Runtime lag due to crawling multiple websites and having to compile all data into a spreadsheet. -Using different coding languages may pose a problem when converting or using input data.
+Python
+Pandas
+NumPy
+Beautiful Soup
+Selenium
+Requests
+Tkinter
+Usage
 
-Updated.
-Webscraping is managed through a Tkinter app, later to be converted into an .exe file.
+Input the desired search parameters, such as the year, card set, character, and PSA grade, into the Tkinter GUI.
+Click the "Submit" button to begin the search.
+The tool will scrape the search results from Beckett Marketplace, Amazon, and eBay, and store the extracted information in a DataFrame.
+The DataFrame will be exported to a CSV and Excel file, and the search results will be displayed in the Tkinter GUI.
+Users can interact with the data by double-clicking on a row in the search results to open the corresponding product URL in a web browser.
+Limitations
+
+The tool is currently limited to searching for trading cards on Beckett Marketplace, Amazon, and eBay.
+It may not work properly if the websites' structure or design changes, which may require updating the web scraping logic.
+The tool is dependent on the availability of the websites being scraped and may not function if the websites are down or inaccessible.
+Third-party libraries used:
+
+[Tkinter](https://docs.python.org/3/library/tkinter.html)
+[Selenium](https://selenium-python.readthedocs.io/)
+[Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/)
+[Pandas](https://pandas.pydata.org/)
